@@ -1,0 +1,1 @@
+cd zmienia katalog, mv przenosi plik, rm usuwa plik

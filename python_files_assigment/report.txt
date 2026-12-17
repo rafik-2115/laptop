@@ -1,0 +1,6 @@
+Product Report
+name            price quantity    value
+cofee           12.50    3    37.50
+tea              8.00    2    16.00
+cocoa           15.25    4    61.00
+suma: 114.5

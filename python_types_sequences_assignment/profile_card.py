@@ -1,0 +1,5 @@
+name = input("Name: ")
+age = int(input("Age: "))
+city = input("City: ")
+wzrost = float(input("height (in meters): "))
+print("====PROFILE====\nname: %s\nAge: %d\nCity: %s\nHeight: %.2f m\n===============" % (name, age, city, wzrost))
