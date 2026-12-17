@@ -1,0 +1,10 @@
+rounds: 6
+hands: 6
+win: 3
+loss: 2
+bust: 1
+push: 0
+blackjack: 0
+net: 0
+final bankroll: 500
+longest winning streak: 2

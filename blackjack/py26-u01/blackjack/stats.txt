@@ -1,0 +1,11 @@
+rounds: 500
+hands: 506
+win: 183
+loss: 127
+bust: 136
+push: 36
+blackjack: 24
+net: -350
+final bankroll: 150
+longest winning streak: 5
+Saved outcomes.pbm (300x40)
